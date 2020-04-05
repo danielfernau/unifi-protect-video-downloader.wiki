@@ -1,4 +1,4 @@
-# v1.x
+### v1.x
 - [Installation](Installation)
 - [Basic Usage](Basic-Usage)
 - [Exit codes and error handling](Exit-codes-and-error-handling)
@@ -7,7 +7,7 @@
 
 ***
 
-# v2.x
+### v2.x
 - [Usage](Usage-(v2.x))
   - [protect-archiver](Usage-(v2.x)#protect-archiver)
     - [download](Usage-(v2.x)#protect-archiver-download)
