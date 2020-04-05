@@ -3,3 +3,127 @@
     - download
     - events
     - sync
+
+### protect-archiver
+```text
+Usage: protect-archiver [OPTIONS] COMMAND [ARGS]...
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  download  Download footage from a local UniFi Protect system
+  events    Download event recordings from UniFi Protect to a local destination
+  sync      Synchronize your UniFi Protect footage to a local destination
+```
+
+### protect-archiver download
+```text
+Usage: protect-archiver download [OPTIONS] DEST
+
+  Download footage from a local UniFi Protect system
+
+Options:
+  --address TEXT                  CloudKey IP address or hostname  [default:
+                                  unifi; required]
+  --port INTEGER                  UniFi Protect service port  [default: 7443]
+  --username TEXT                 Username of user with local access.
+                                  [required]
+  --password TEXT                 Password of user with local access
+                                  [required]
+  --verify-ssl                    Verify CloudKey SSL certificate  [default:
+                                  False]
+  --cameras TEXT                  Comma-separated list of one or more camera
+                                  IDs ('--cameras="id_1,id_2,id_3,..."'). Use
+                                  '--cameras=all' to download footage of all
+                                  available cameras.  [default: all]
+  --wait-between-downloads INTEGER
+                                  Time to wait between file downloads, in
+                                  seconds  [default: 0]
+  --ignore-failed-downloads       Ignore failed downloads and continue with
+                                  next download  [default: False]
+  --skip-existing-files           Skip downloading files which already exist
+                                  on disk  [default: False]
+  --touch-files                   Create local file without content for
+                                  current download - useful in combination
+                                  with '--skip-existing-files' to skip
+                                  problematic segments  [default: False]
+  --use-subfolders / --no-use-subfolders
+                                  Save footage to folder structure with format
+                                  'YYYY/MM/DD/camera_name/'  [default: True]
+  --download-request-timeout FLOAT
+                                  Time to wait before aborting download
+                                  request, in seconds  [default: 60.0]
+  --start [%Y-%m-%d|%Y-%m-%dT%H:%M:%S|%Y-%m-%d %H:%M:%S|%Y-%m-%d %H:%M:%S%z]
+                                  Download range start time.
+  --end [%Y-%m-%d|%Y-%m-%dT%H:%M:%S|%Y-%m-%d %H:%M:%S|%Y-%m-%d %H:%M:%S%z]
+                                  Download range end time.
+  --snapshot                      Capture and download a snapshot from the
+                                  specified camera(s). This flag cannot be
+                                  used in combination with the normal video
+                                  download mode.  [default: False]
+  --help                          Show this message and exit.
+```
+
+### protect-archiver events
+```text
+Usage: protect-archiver events [OPTIONS] DEST
+
+  Download event recordings from UniFi Protect to a local destination
+
+Options:
+  --address TEXT                  CloudKey IP address or hostname  [default:
+                                  unifi; required]
+  --port INTEGER                  UniFi Protect service port  [default: 7443]
+  --username TEXT                 Username of user with local access
+                                  [required]
+  --password TEXT                 Password of user with local access
+                                  [required]
+  --verify-ssl                    Verify CloudKey SSL certificate  [default:
+                                  False]
+  --ignore-failed-downloads       Ignore failed downloads and continue with
+                                  next download  [default: False]
+  --cameras TEXT                  Comma-separated list of one or more camera
+                                  IDs ('--cameras="id_1,id_2,id_3,..."'). Use
+                                  '--cameras=all' to download footage of all
+                                  available cameras.  [default: all]
+  --use-subfolders / --no-use-subfolders
+                                  Save footage to folder structure with format
+                                  'YYYY/MM/DD/camera_name/'  [default: True]
+  --download-request-timeout FLOAT
+                                  Time to wait before aborting download
+                                  request, in seconds  [default: 60.0]
+  --skip-existing-files           Skip downloading files which already exist
+                                  on disk  [default: False]
+  --start [%Y-%m-%d|%Y-%m-%dT%H:%M:%S|%Y-%m-%d %H:%M:%S|%Y-%m-%d %H:%M:%S%z]
+                                  Download range start time.   [required]
+  --end [%Y-%m-%d|%Y-%m-%dT%H:%M:%S|%Y-%m-%d %H:%M:%S|%Y-%m-%d %H:%M:%S%z]
+                                  Download range end time.   [required]
+  --download-motion-heatmaps      Also download motion heatmaps for event
+                                  recordings  [default: False]
+  --help                          Show this message and exit.
+```
+
+### protect-archiver sync
+```text
+Usage: protect-archiver sync [OPTIONS] DEST
+
+  Synchronize your UniFi Protect footage to a local destination
+
+Options:
+  --address TEXT             CloudKey IP address or hostname  [default: unifi;
+                             required]
+  --port INTEGER             UniFi Protect service port  [default: 7443]
+  --username TEXT            Username of user with local access  [required]
+  --password TEXT            Password of user with local access  [required]
+  --statefile TEXT           [default: sync.state]
+  --ignore-state             [default: False]
+  --verify-ssl               Verify CloudKey SSL certificate  [default: False]
+  --ignore-failed-downloads  Ignore failed downloads and continue with next
+                             download  [default: False]
+  --cameras TEXT             Comma-separated list of one or more camera IDs ('
+                             --cameras="id_1,id_2,id_3,..."'). Use '--
+                             cameras=all' to download footage of all available
+                             cameras.  [default: all]
+  --help                     Show this message and exit.
+```
