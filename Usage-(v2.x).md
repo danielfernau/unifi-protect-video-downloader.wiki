@@ -1,8 +1,10 @@
 ### Available commands:
-- protect-archiver
-    - download
-    - events
-    - sync
+- [protect-archiver](#protect-archiver)
+    - [download](#protect-archiver-download)
+    - [events](#protect-archiver-events)
+    - [sync](#protect-archiver-sync)
+
+***
 
 ### protect-archiver
 ```text
