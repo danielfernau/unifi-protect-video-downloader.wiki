@@ -1,15 +1,11 @@
 [Home](https://github.com/unifi-toolbox/unifi-protect-video-downloader/wiki)
 
-***
-
 ### v1.x
 - [Installation](Installation)
 - [Basic Usage](Basic-Usage)
 - [Exit codes and error handling](Exit-codes-and-error-handling)
 - [How the program works (simplified)](How-the-program-works-(simplified))
 - [How the API for video downloads works (simplified)](How-the-API-for-video-downloads-works-(simplified))
-
-***
 
 ### v2.x
 - [Usage](Usage-(v2.x))
