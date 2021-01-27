@@ -1,3 +1,5 @@
+`v1.x documentation`
+
 - If the tool stops due to an API problem during download, its exit code is `5`. To learn more about automatically restarting processes that exit with a non-zero status code, have a look at https://stackoverflow.com/a/697064 – waiting 120 seconds before restarting the process gives the Protect service on the Cloud Key some time to automatically restart
 
 - If you want to use this tool in a script or some other kind of automated environment, the exit codes are:  
