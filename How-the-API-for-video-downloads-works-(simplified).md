@@ -1,3 +1,5 @@
+`v1.x documentation`
+
 1. POST to **/api/auth** with JSON payload `{"username": "your_username", "password":"your_password"}``
     - returns status code 401 if credentials are wrong
     - returns status code 200, some JSON data with information about the authenticated user and an _Authorization_ header containing an OAuth Bearer Token
