@@ -1,3 +1,5 @@
+`v1.x documentation`
+
 1. Check if all required parameters are set
 2. Check if local target directory exists
 3. POST to **/api/auth** with _username_ and _password_ to retrieve API Bearer Token
