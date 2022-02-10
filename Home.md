@@ -7,7 +7,7 @@ Tool to download footage from a local UniFi Protect system
 
 ---
 
-Latest release: https://github.com/unifi-toolbox/unifi-protect-video-downloader/releases/latest
+Latest release: https://github.com/danielfernau/unifi-protect-video-downloader/releases/latest
 
 ---
 
