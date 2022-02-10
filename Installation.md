@@ -11,7 +11,7 @@
 
 Using Git: `git clone https://github.com/unifi-toolbox/unifi-protect-video-downloader.git`  
 
-Or download and extract the release .zip file from https://github.com/unifi-toolbox/unifi-protect-video-downloader/releases/latest
+Or download and extract the release .zip file from https://github.com/danielfernau/unifi-protect-video-downloader/releases/latest
 
 ---
 
